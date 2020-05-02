@@ -1,4 +1,3 @@
-# Entity Selectors
 
 The entity selectors in DPScript let you, just like in vanilla minecraft commands, select entities using some parameters. But in DPScript, the selector syntax has been tweaked and improved so writing those selectors is much easier and much more readable.
 
