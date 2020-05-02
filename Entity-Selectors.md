@@ -18,7 +18,7 @@ In DPScript, you can just compare the value to the parameter name.
 
 For example - selecting players by their xp level:
 
-`@a[level=30..]` =>> `@a[level >= 30]`
+`@a[level=30..]` => `@a[level >= 30]`
 
 It's undoubtedly much more readable.
 
