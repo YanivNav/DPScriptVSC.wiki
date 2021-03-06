@@ -1,4 +1,4 @@
-# First Steps
+
 So how does a DPScript work? Let's take a look at a simple example and explain what everything means and does.
 
 ```txt
