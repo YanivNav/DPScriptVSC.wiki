@@ -14,4 +14,4 @@ A dpscript file named `main.dps` will automatically use the datapack's name (the
 
 Now that you have your first DPScript file, you may start developing datapacks!
 
-[Next: First Steps](https://github.com/TheShinyBunny/DPScriptVSC/wiki/First_Steps)
+[Next: First Steps](https://github.com/TheShinyBunny/DPScriptVSC/wiki/First-Steps)
